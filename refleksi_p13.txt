@@ -1,0 +1,9 @@
+REFLEKSI PERTEMUAN 13 - STRUCT, UNION, DAN ENUM
+
+1. Daya dihitung otomatis dari hasil perkalian tegangan dan arus sesuai ketentuan tugas. Cara ini mengurangi kesalahan input dan menjaga konsistensi antara nilai tegangan, arus, dan daya.
+
+2. Struct AlatUkur digunakan untuk menyimpan informasi satu alat, termasuk tanggal kalibrasi dalam nested struct. Array of struct lebih tepat digunakan ketika terdapat banyak rekaman pengukuran dengan format yang sama, sehingga data dapat diolah melalui perulangan.
+
+3. Enum memberikan nama yang jelas pada setiap kategori, misalnya RENDAH, NORMAL, dan TINGGI. Penggunaan nama tersebut memudahkan pembacaan kode dan mengurangi kesalahan saat menentukan kondisi dibandingkan angka 0, 1, dan 2 tanpa keterangan.
+
+4. Informasi yang perlu disimpan adalah tegangan, arus, daya, dan waktuDetik untuk setiap rekaman. Jumlah atau urutan rekaman serta satuan besaran juga perlu diperhatikan agar data dapat dibaca dan diolah kembali dengan benar.
